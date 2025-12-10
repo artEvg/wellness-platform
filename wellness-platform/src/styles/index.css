@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+
+@layer base {
+	:root {
+		--color-primary: #2c3e50;
+		--color-secondary: #3498db;
+		--color-accent: #e8f4f8;
+		--color-warm: #f5e6d3;
+		--color-success: #27ae60;
+		--color-danger: #e74c3c;
+	}
+}
+
+
+@keyframes fadeInUp {
+	from {
+		opacity: 0;
+		transform: translateY(30px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes slideIn {
+	from {
+		opacity: 0;
+		transform: translateX(-20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+@keyframes pulse-glow {
+	0%,
+	100% {
+		opacity: 1;
+	}
+	50% {
+		opacity: 0.7;
+	}
+}
+
+@layer utilities {
+	.animate-fade-in-up {
+		animation: fadeInUp 0.6s ease-out;
+	}
+
+	.animate-slide-in {
+		animation: slideIn 0.5s ease-out;
+	}
+
+	.animate-pulse-glow {
+		animation: pulse-glow 2s ease-in-out infinite;
+	}
+}
